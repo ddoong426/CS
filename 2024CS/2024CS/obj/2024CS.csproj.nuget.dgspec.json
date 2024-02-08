@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\mom11\\OneDrive\\Desktop\\수업\\2024CS\\2024CS\\2024CS.csproj": {}
+    "C:\\Users\\mom11\\OneDrive\\Desktop\\CS\\2024CS\\2024CS\\2024CS.csproj": {}
   },
   "projects": {
-    "C:\\Users\\mom11\\OneDrive\\Desktop\\수업\\2024CS\\2024CS\\2024CS.csproj": {
+    "C:\\Users\\mom11\\OneDrive\\Desktop\\CS\\2024CS\\2024CS\\2024CS.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\mom11\\OneDrive\\Desktop\\수업\\2024CS\\2024CS\\2024CS.csproj",
+        "projectUniqueName": "C:\\Users\\mom11\\OneDrive\\Desktop\\CS\\2024CS\\2024CS\\2024CS.csproj",
         "projectName": "2024CS",
-        "projectPath": "C:\\Users\\mom11\\OneDrive\\Desktop\\수업\\2024CS\\2024CS\\2024CS.csproj",
+        "projectPath": "C:\\Users\\mom11\\OneDrive\\Desktop\\CS\\2024CS\\2024CS\\2024CS.csproj",
         "packagesPath": "C:\\Users\\mom11\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\mom11\\OneDrive\\Desktop\\수업\\2024CS\\2024CS\\obj\\",
+        "outputPath": "C:\\Users\\mom11\\OneDrive\\Desktop\\CS\\2024CS\\2024CS\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

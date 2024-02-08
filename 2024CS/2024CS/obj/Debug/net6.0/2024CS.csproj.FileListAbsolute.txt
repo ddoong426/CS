@@ -1,0 +1,14 @@
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\2024CS\bin\Debug\net6.0\2024CS.exe
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\2024CS\bin\Debug\net6.0\2024CS.deps.json
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\2024CS\bin\Debug\net6.0\2024CS.runtimeconfig.json
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\2024CS\bin\Debug\net6.0\2024CS.dll
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\2024CS\bin\Debug\net6.0\2024CS.pdb
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\2024CS\obj\Debug\net6.0\2024CS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\2024CS\obj\Debug\net6.0\2024CS.AssemblyInfoInputs.cache
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\2024CS\obj\Debug\net6.0\2024CS.AssemblyInfo.cs
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\2024CS\obj\Debug\net6.0\2024CS.csproj.CoreCompileInputs.cache
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\2024CS\obj\Debug\net6.0\2024CS.dll
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\2024CS\obj\Debug\net6.0\refint\2024CS.dll
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\2024CS\obj\Debug\net6.0\2024CS.pdb
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\2024CS\obj\Debug\net6.0\2024CS.genruntimeconfig.cache
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\2024CS\obj\Debug\net6.0\ref\2024CS.dll

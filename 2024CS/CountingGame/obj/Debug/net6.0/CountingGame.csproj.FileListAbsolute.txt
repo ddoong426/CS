@@ -1,0 +1,14 @@
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\CountingGame\bin\Debug\net6.0\CountingGame.exe
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\CountingGame\bin\Debug\net6.0\CountingGame.deps.json
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\CountingGame\bin\Debug\net6.0\CountingGame.runtimeconfig.json
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\CountingGame\bin\Debug\net6.0\CountingGame.dll
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\CountingGame\bin\Debug\net6.0\CountingGame.pdb
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\CountingGame\obj\Debug\net6.0\CountingGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\CountingGame\obj\Debug\net6.0\CountingGame.AssemblyInfoInputs.cache
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\CountingGame\obj\Debug\net6.0\CountingGame.AssemblyInfo.cs
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\CountingGame\obj\Debug\net6.0\CountingGame.csproj.CoreCompileInputs.cache
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\CountingGame\obj\Debug\net6.0\CountingGame.dll
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\CountingGame\obj\Debug\net6.0\refint\CountingGame.dll
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\CountingGame\obj\Debug\net6.0\CountingGame.pdb
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\CountingGame\obj\Debug\net6.0\CountingGame.genruntimeconfig.cache
+C:\Users\mom11\OneDrive\Desktop\CS\2024CS\CountingGame\obj\Debug\net6.0\ref\CountingGame.dll
